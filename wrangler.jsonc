@@ -1,14 +1,24 @@
-// Despliegue en Cloudflare Workers como sitio estático.
+// Despliegue en Cloudflare Workers.
 // Cloudflare ejecuta `npm run build` y después `npx wrangler deploy`.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "armyspain-frontend",
+  "main": "worker/index.ts",
   "compatibility_date": "2026-12-01",
+
   "assets": {
     // Salida de `npm run build`: /es-ES/, /en-GB/ e index.html raíz con la redirección por idioma.
     "directory": "./dist/ArmySpain_Frontend/browser",
+    "binding": "ASSETS",
     // /es-ES/proyectos -> /es-ES/proyectos/index.html
     "html_handling": "auto-trailing-slash",
-    "not_found_handling": "none"
-  }
+    "not_found_handling": "none",
+    // El Worker solo se ejecuta para la API; el resto lo sirve Cloudflare directamente.
+    "run_worker_first": ["/api/*"]
+  },
+
+  // Worker de la API (repositorio ArmySpain_Backend). Debe estar desplegado antes que este.
+  "services": [
+    { "binding": "API", "service": "armyspain-api" }
+  ]
 }
