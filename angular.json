@@ -2,7 +2,8 @@
   "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
   "version": 1,
   "cli": {
-    "packageManager": "npm"
+    "packageManager": "npm",
+    "analytics": "c22bacaa-7c26-474b-8d30-a70a0de5e73c"
   },
   "newProjectRoot": "projects",
   "projects": {
@@ -31,6 +32,17 @@
             "outputMode": "server",
             "ssr": {
               "entry": "src/server.ts"
+            },
+            "polyfills": [
+              "@angular/localize/init"
+            ],
+            "localize": true,
+            "security": {
+              "allowedHosts": [
+                "localhost",
+                "armyspain.es",
+                "www.armyspain.es"
+              ]
             }
           },
           "configurations": {
@@ -53,6 +65,16 @@
               "optimization": false,
               "extractLicenses": false,
               "sourceMap": true
+            },
+            "es": {
+              "localize": [
+                "es-ES"
+              ]
+            },
+            "en": {
+              "localize": [
+                "en-GB"
+              ]
             }
           },
           "defaultConfiguration": "production"
@@ -64,13 +86,42 @@
               "buildTarget": "ArmySpain_Frontend:build:production"
             },
             "development": {
-              "buildTarget": "ArmySpain_Frontend:build:development"
+              "buildTarget": "ArmySpain_Frontend:build:development,es"
+            },
+            "development-es": {
+              "buildTarget": "ArmySpain_Frontend:build:development,es"
+            },
+            "development-en": {
+              "buildTarget": "ArmySpain_Frontend:build:development,en"
             }
           },
-          "defaultConfiguration": "development"
+          "defaultConfiguration": "development",
+          "options": {
+            "proxyConfig": "proxy.conf.json"
+          }
         },
         "test": {
           "builder": "@angular/build:unit-test"
+        },
+        "extract-i18n": {
+          "builder": "@angular/build:extract-i18n",
+          "options": {
+            "buildTarget": "ArmySpain_Frontend:build",
+            "outputPath": "src/locale",
+            "format": "xlf2"
+          }
+        }
+      },
+      "i18n": {
+        "sourceLocale": {
+          "code": "es-ES",
+          "subPath": "es-ES"
+        },
+        "locales": {
+          "en-GB": {
+            "translation": "src/locale/messages.en-GB.xlf",
+            "subPath": "en-GB"
+          }
         }
       }
     }

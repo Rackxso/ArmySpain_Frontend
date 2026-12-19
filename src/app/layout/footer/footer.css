@@ -1,0 +1,48 @@
+.footer {
+  padding: 3rem 5rem 2rem;
+  background: var(--purple-950);
+  color: var(--lavender-100);
+  font-size: 0.8125rem;
+}
+
+.top {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 3rem;
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid rgb(255 255 255 / 0.1);
+}
+
+.brand {
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  color: var(--white);
+}
+
+.col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.col h2 {
+  margin: 0 0 0.25rem;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--lavender-300);
+}
+
+.col a {
+  color: var(--lavender-100);
+  text-decoration: none;
+}
+
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  padding-top: 1.5rem;
+  font-size: 0.75rem;
+  color: var(--lavender-300);
+}

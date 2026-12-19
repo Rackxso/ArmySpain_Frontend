@@ -1,0 +1,27 @@
+<header class="header">
+  <a routerLink="/" class="brand"><strong>ARMY</strong> España</a>
+
+  <nav class="nav" i18n-aria-label="@@header.navLabel" aria-label="Navegación principal">
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }"
+      i18n="@@nav.home">Inicio</a>
+    <a routerLink="/quienes-somos" routerLinkActive="active" i18n="@@nav.about">¿Quiénes somos?</a>
+    <a routerLink="/proyectos" routerLinkActive="active" i18n="@@nav.projects">Proyectos</a>
+  </nav>
+
+  <div class="actions">
+    <ul class="lang" i18n-aria-label="@@header.langLabel" aria-label="Idioma">
+      @for (locale of locales; track locale.code) {
+        <li>
+          @if (locale.code === localeId) {
+            <span class="lang-current" aria-current="true" [attr.lang]="locale.code">{{ locale.label }}</span>
+          } @else {
+            <a [href]="hrefFor(locale.subPath)" [attr.hreflang]="locale.code" [attr.lang]="locale.code">{{
+              locale.label
+            }}</a>
+          }
+        </li>
+      }
+    </ul>
+    <a routerLink="/unete" class="btn-primary" i18n="@@nav.join">Únete a la Familia</a>
+  </div>
+</header>

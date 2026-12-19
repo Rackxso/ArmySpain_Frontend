@@ -1,0 +1,54 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 1.25rem 5rem;
+  background: var(--purple-900);
+  color: var(--white);
+}
+
+.brand {
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  color: var(--white);
+  text-decoration: none;
+}
+
+.nav {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav a {
+  color: var(--white);
+  text-decoration: none;
+  font-size: 0.875rem;
+}
+
+.nav a.active {
+  color: var(--lavender-300);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.lang {
+  display: flex;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.8125rem;
+}
+
+.lang a {
+  color: var(--lavender-300);
+}
+
+.lang-current {
+  font-weight: 600;
+}
