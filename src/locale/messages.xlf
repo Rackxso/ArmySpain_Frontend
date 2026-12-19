@@ -158,7 +158,7 @@
     </unit>
     <unit id="footer.press">
       <notes>
-        <note category="location">src/app/layout/footer/footer.html:32,36</note>
+        <note category="location">src/app/layout/footer/footer.html:32,34</note>
       </notes>
       <segment>
         <source>Contacto de prensa</source>
@@ -174,7 +174,7 @@
     </unit>
     <unit id="footer.disclaimer">
       <notes>
-        <note category="location">src/app/layout/footer/footer.html:39,43</note>
+        <note category="location">src/app/layout/footer/footer.html:39,42</note>
       </notes>
       <segment>
         <source> Aviso: ARMY España es un club de fans sin ánimo de lucro y no está afiliado directamente con HYBE ni Big Hit Music. </source>
@@ -214,7 +214,7 @@
     </unit>
     <unit id="header.langLabel">
       <notes>
-        <note category="location">src/app/layout/header/header.html:13</note>
+        <note category="location">src/app/layout/header/header.html:12,13</note>
       </notes>
       <segment>
         <source>Idioma</source>
@@ -246,12 +246,44 @@
         <source>Conoce la comunidad ARMY España y el grupo que nos une.</source>
       </segment>
     </unit>
-    <unit id="home.title">
+    <unit id="home.hero.imageAlt">
       <notes>
-        <note category="location">src/app/pages/home/home.ts:8,10</note>
+        <note category="location">src/app/pages/home/home.html:9,12</note>
       </notes>
       <segment>
-        <source>El latido de ARMY en España</source>
+        <source>BTS actuando en un escenario iluminado en tonos morados</source>
+      </segment>
+    </unit>
+    <unit id="home.title">
+      <notes>
+        <note category="location">src/app/pages/home/home.html:13,14</note>
+      </notes>
+      <segment>
+        <source>El latido de <pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span class=&quot;accent&quot;&gt;" dispEnd="&lt;/span&gt;">ARMY</pc> en España</source>
+      </segment>
+    </unit>
+    <unit id="home.hero.text">
+      <notes>
+        <note category="location">src/app/pages/home/home.html:15,18</note>
+      </notes>
+      <segment>
+        <source> Somos la comunidad de fans de BTS en España: quedadas, eventos, proyectos solidarios y mucho amor púrpura. Únete y vívelo con nosotros. </source>
+      </segment>
+    </unit>
+    <unit id="home.hero.events">
+      <notes>
+        <note category="location">src/app/pages/home/home.html:20,22</note>
+      </notes>
+      <segment>
+        <source> Ver próximos eventos </source>
+      </segment>
+    </unit>
+    <unit id="home.hero.more">
+      <notes>
+        <note category="location">src/app/pages/home/home.html:22,25</note>
+      </notes>
+      <segment>
+        <source>Saber más</source>
       </segment>
     </unit>
     <unit id="join.hero.title">

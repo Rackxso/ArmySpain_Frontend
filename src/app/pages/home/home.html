@@ -1,0 +1,25 @@
+<section class="hero">
+  <!-- Imagen principal (LCP): se precarga y no se difiere. -->
+  <img
+    class="hero-bg"
+    ngSrc="images/portada-bts.webp"
+    fill
+    priority
+    i18n-alt="@@home.hero.imageAlt"
+    alt="BTS actuando en un escenario iluminado en tonos morados"
+  />
+
+  <div class="hero-content">
+    <h1 i18n="@@home.title">El latido de <span class="accent">ARMY</span> en España</h1>
+    <p class="hero-text" i18n="@@home.hero.text">
+      Somos la comunidad de fans de BTS en España: quedadas, eventos, proyectos solidarios y mucho
+      amor púrpura. Únete y vívelo con nosotros.
+    </p>
+    <div class="hero-actions">
+      <a routerLink="/" fragment="eventos" class="btn-primary" i18n="@@home.hero.events">
+        Ver próximos eventos
+      </a>
+      <a routerLink="/quienes-somos" class="btn-ghost" i18n="@@home.hero.more">Saber más</a>
+    </div>
+  </div>
+</section>
